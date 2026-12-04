@@ -1,7 +1,7 @@
 # Multi-stage production image: build the Phel app, then ship a slim runtime.
 
 # ---- Stage 1: build ----
-FROM php:8.5-cli AS build
+FROM php:8.6-cli AS build
 # Composer needs unzip to extract dist archives; the base image has neither it nor ext-zip.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends unzip \
@@ -20,7 +20,7 @@ RUN composer build
 # ---- Stage 2: runtime ----
 # FrankenPHP (Caddy + PHP): multi-threaded, serves public/ directly, falls back
 # to public/index.php, and has request body and timeout limits (build/Caddyfile).
-FROM dunglas/frankenphp:php8.5-alpine AS runtime
+FROM dunglas/frankenphp:php8.6-alpine AS runtime
 WORKDIR /app
 
 # Production PHP settings: no errors or PHP version leaked to clients, errors
