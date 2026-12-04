@@ -1,6 +1,6 @@
 # web-skeleton
 
-Web app starter in [Phel](https://phel-lang.org/) (compiles to PHP). Needs PHP >= 8.5 and Composer. Sources are `.phel` files under `src/`; tests mirror them under `tests/`. Namespaces use a dot (`web-skeleton.controller.routes`).
+Web app starter in [Phel](https://phel-lang.org/) (compiles to PHP). Needs PHP >= 8.6 and Composer. Sources are `.phel` files under `src/`; tests mirror them under `tests/`. Namespaces use a dot (`web-skeleton.controller.routes`).
 
 Edit specs under `.agnostic-ai/`, then run `agnostic-ai sync`. Never edit generated files (`CLAUDE.md`, `AGENTS.md`, `.claude/`, `.codex/`, `.agents/`).
 
