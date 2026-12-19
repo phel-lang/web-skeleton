@@ -4,7 +4,7 @@ Thanks for helping improve the Phel Web Skeleton.
 
 ## Setup
 
-You need PHP 8.5 or newer and [Composer](https://getcomposer.org/).
+You need PHP 8.6 or newer and [Composer](https://getcomposer.org/).
 
 ```bash
 composer install
