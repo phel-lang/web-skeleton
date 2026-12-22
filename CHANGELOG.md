@@ -2,7 +2,7 @@
 
 All notable changes to this skeleton are documented here.
 
-The format follows [Keep a Changelog](https://keepachangelog.com/). This project tracks [Phel](https://github.com/phel-lang/phel-lang) releases and has no versions of its own.
+The format follows [Keep a Changelog](https://keepachangelog.com/). The first version, 1.0.0, is for [Phel](https://github.com/phel-lang/phel-lang) 1.0.
 
 ## [Unreleased]
 
