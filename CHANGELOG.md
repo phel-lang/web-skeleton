@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). This project
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-22
+
 ### Added
 
 - `HEAD` requests are served as `GET` without a body.
