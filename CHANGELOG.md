@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). The first ve
 
 ## [Unreleased]
 
+### Changed
+
+- Require `symfony/var-dumper` ^8.0.
+
 ## [1.0.0] - 2026-12-22
 
 ### Added
