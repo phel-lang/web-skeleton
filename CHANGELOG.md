@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/). The first ve
 
 ## [Unreleased]
 
+## [1.1.0] - 2027-01-01
+
 ### Changed
 
 - Require Phel ^1.1.
