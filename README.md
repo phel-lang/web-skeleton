@@ -10,7 +10,7 @@ You get routing, JSON and HTML responses, middleware, request validation, tests,
 
 You need PHP 8.6 or newer and [Composer](https://getcomposer.org/).
 
-The skeleton requires phel-lang `^1.0`.
+The skeleton requires phel-lang `^1.1`.
 
 ```bash
 composer install
