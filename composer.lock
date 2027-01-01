@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "888cd862a3f914cbee8138e3b86608e6",
+    "content-hash": "55508ad61ddb09629584ec63c3c945c4",
     "packages": [
         {
             "name": "amphp/amp",
@@ -139,16 +139,16 @@
         },
         {
             "name": "gacela-project/container",
-            "version": "2.3.2",
+            "version": "2.3.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/gacela-project/container.git",
-                "reference": "9f1443673158406db7693f0d754ebf46a61b71c9"
+                "reference": "3229f021caee511c41acb2baed63595407c134d1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/gacela-project/container/zipball/9f1443673158406db7693f0d754ebf46a61b71c9",
-                "reference": "9f1443673158406db7693f0d754ebf46a61b71c9",
+                "url": "https://api.github.com/repos/gacela-project/container/zipball/3229f021caee511c41acb2baed63595407c134d1",
+                "reference": "3229f021caee511c41acb2baed63595407c134d1",
                 "shasum": ""
             },
             "require": {
@@ -203,7 +203,7 @@
             ],
             "support": {
                 "issues": "https://github.com/gacela-project/container/issues",
-                "source": "https://github.com/gacela-project/container/tree/2.3.2"
+                "source": "https://github.com/gacela-project/container/tree/2.3.3"
             },
             "funding": [
                 {
@@ -211,25 +211,25 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-24T08:26:41+00:00",
-            "published-time": "2026-12-24T08:27:52+00:00"
+            "time": "2027-01-01T11:25:38+00:00",
+            "published-time": "2027-01-01T11:25:48+00:00"
         },
         {
             "name": "gacela-project/gacela",
-            "version": "2.11.0",
+            "version": "2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/gacela-project/gacela.git",
-                "reference": "d10368951dcdd2bcb09fb680e0a99aa28403c45d"
+                "reference": "0abd5b0f8cfe1ab5f184c03f2b87184c421d484b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/gacela-project/gacela/zipball/d10368951dcdd2bcb09fb680e0a99aa28403c45d",
-                "reference": "d10368951dcdd2bcb09fb680e0a99aa28403c45d",
+                "url": "https://api.github.com/repos/gacela-project/gacela/zipball/0abd5b0f8cfe1ab5f184c03f2b87184c421d484b",
+                "reference": "0abd5b0f8cfe1ab5f184c03f2b87184c421d484b",
                 "shasum": ""
             },
             "require": {
-                "gacela-project/container": "^2.3.2",
+                "gacela-project/container": "^2.3.3",
                 "php": ">=8.3",
                 "psr/event-dispatcher": "^1.0"
             },
@@ -237,12 +237,12 @@
                 "bamarni/composer-bin-plugin": "^1.8",
                 "ergebnis/composer-normalize": "^2.50",
                 "friendsofphp/php-cs-fixer": "^3.95",
-                "illuminate/config": "^11.28 || ^12.0",
-                "illuminate/console": "^11.28 || ^12.0",
-                "illuminate/container": "^11.28 || ^12.0",
-                "illuminate/contracts": "^11.28 || ^12.0",
-                "illuminate/events": "^11.28 || ^12.0",
-                "illuminate/support": "^11.28 || ^12.0",
+                "illuminate/config": "^11.28 || ^12.0 || ^13.0",
+                "illuminate/console": "^11.28 || ^12.0 || ^13.0",
+                "illuminate/container": "^11.28 || ^12.0 || ^13.0",
+                "illuminate/contracts": "^11.28 || ^12.0 || ^13.0",
+                "illuminate/events": "^11.28 || ^12.0 || ^13.0",
+                "illuminate/support": "^11.28 || ^12.0 || ^13.0",
                 "infection/infection": "^0.34",
                 "nikic/php-parser": "^5.4",
                 "phpbench/phpbench": "^1.4",
@@ -255,7 +255,6 @@
                 "symfony/console": "^7.0 || ^8.0",
                 "symfony/dependency-injection": "^7.0 || ^8.0",
                 "symfony/http-kernel": "^7.0 || ^8.0",
-                "symfony/var-dumper": "^7.0 || ^8.0",
                 "vimeo/psalm": "^6.16"
             },
             "suggest": {
@@ -315,7 +314,7 @@
             ],
             "support": {
                 "issues": "https://github.com/gacela-project/gacela/issues",
-                "source": "https://github.com/gacela-project/gacela/tree/2.11.0"
+                "source": "https://github.com/gacela-project/gacela/tree/2.13.0"
             },
             "funding": [
                 {
@@ -323,21 +322,21 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-24T12:15:02+00:00",
-            "published-time": "2026-12-24T12:16:47+00:00"
+            "time": "2027-01-01T11:41:16+00:00",
+            "published-time": "2027-01-01T11:44:27+00:00"
         },
         {
             "name": "phel-lang/phel-lang",
-            "version": "v1.0.0",
+            "version": "v1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phel-lang/phel-lang.git",
-                "reference": "2ca49c7f24b58e8661197acc549cfdec5b4df184"
+                "reference": "ad820e316dc61dcdeabc354600d87ff78896cb3b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phel-lang/phel-lang/zipball/2ca49c7f24b58e8661197acc549cfdec5b4df184",
-                "reference": "2ca49c7f24b58e8661197acc549cfdec5b4df184",
+                "url": "https://api.github.com/repos/phel-lang/phel-lang/zipball/ad820e316dc61dcdeabc354600d87ff78896cb3b",
+                "reference": "ad820e316dc61dcdeabc354600d87ff78896cb3b",
                 "shasum": ""
             },
             "require": {
@@ -346,13 +345,13 @@
                 "ext-phar": "*",
                 "ext-tokenizer": "*",
                 "ext-zlib": "*",
-                "gacela-project/gacela": "^2.8",
+                "gacela-project/gacela": "^2.13",
                 "php": ">=8.6",
                 "phpdocumentor/type-resolver": "^2.0",
                 "phpstan/phpdoc-parser": "^2.3",
-                "symfony/console": "^7.3|^8.0",
+                "symfony/console": "^7.3 || ^8.0",
                 "symfony/polyfill-mbstring": "^1.30",
-                "symfony/routing": "^7.3|^8.0"
+                "symfony/routing": "^7.3 || ^8.0"
             },
             "require-dev": {
                 "brianium/paratest": "^7",
@@ -363,9 +362,7 @@
                 "phpbench/phpbench": "^1.7",
                 "phpstan/phpstan": "^2.2",
                 "phpstan/phpstan-deprecation-rules": "^2.0",
-                "phpstan/phpstan-phpunit": "^2.0",
-                "phpunit/phpunit": "^11.0|^12.0|^13.0",
-                "psalm/plugin-phpunit": "^1.3.7",
+                "phpunit/phpunit": "^11.0 || ^12.0 || ^13.0",
                 "rector/rector": "^2.6.7",
                 "vimeo/psalm": "^7.24"
             },
@@ -410,7 +407,7 @@
             ],
             "support": {
                 "issues": "https://github.com/phel-lang/phel-lang/issues",
-                "source": "https://github.com/phel-lang/phel-lang/tree/v1.0.0"
+                "source": "https://github.com/phel-lang/phel-lang/tree/v1.1.0"
             },
             "funding": [
                 {
@@ -418,8 +415,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-12-19T15:21:47+00:00",
-            "published-time": "2026-12-19T15:22:20+00:00"
+            "time": "2027-01-01T17:05:09+00:00",
+            "published-time": "2027-01-01T17:07:32+00:00"
         },
         {
             "name": "phpdocumentor/reflection-common",
@@ -482,16 +479,16 @@
         },
         {
             "name": "phpdocumentor/type-resolver",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpDocumentor/TypeResolver.git",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/dbe2133bb23e2e33a6834f4ed417f24a1b167769",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769",
+                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
                 "shasum": ""
             },
             "require": {
@@ -534,10 +531,10 @@
             "description": "A PSR-5 based resolver of Class names, Types and Structural Element Names",
             "support": {
                 "issues": "https://github.com/phpDocumentor/TypeResolver/issues",
-                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0"
+                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.1"
             },
-            "time": "2026-09-27T19:32:54+00:00",
-            "published-time": "2026-09-28T18:39:55+00:00"
+            "time": "2026-12-26T11:57:00+00:00",
+            "published-time": "2026-12-26T11:58:31+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -767,16 +764,16 @@
         },
         {
             "name": "symfony/console",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "a4d1531da6c392a76233dc52f6e3ab610f6dae20"
+                "reference": "e118ac57813062a47ec6aa20e9a11c08f0aa850c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/a4d1531da6c392a76233dc52f6e3ab610f6dae20",
-                "reference": "a4d1531da6c392a76233dc52f6e3ab610f6dae20",
+                "url": "https://api.github.com/repos/symfony/console/zipball/e118ac57813062a47ec6aa20e9a11c08f0aa850c",
+                "reference": "e118ac57813062a47ec6aa20e9a11c08f0aa850c",
                 "shasum": ""
             },
             "require": {
@@ -843,7 +840,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v8.2.2"
+                "source": "https://github.com/symfony/console/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -863,8 +860,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T14:03:18+00:00",
-            "published-time": "2026-12-16T08:38:58+00:00"
+            "time": "2026-12-29T17:44:58+00:00",
+            "published-time": "2026-12-30T11:13:27+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -1360,16 +1357,16 @@
         },
         {
             "name": "symfony/routing",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/routing.git",
-                "reference": "a5496397cbc2be35e9fa19dd5bfccbf35ef73006"
+                "reference": "4d29273abfdd2e10edc187ce27b04791bd5026bd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/routing/zipball/a5496397cbc2be35e9fa19dd5bfccbf35ef73006",
-                "reference": "a5496397cbc2be35e9fa19dd5bfccbf35ef73006",
+                "url": "https://api.github.com/repos/symfony/routing/zipball/4d29273abfdd2e10edc187ce27b04791bd5026bd",
+                "reference": "4d29273abfdd2e10edc187ce27b04791bd5026bd",
                 "shasum": ""
             },
             "require": {
@@ -1426,7 +1423,7 @@
                 "url"
             ],
             "support": {
-                "source": "https://github.com/symfony/routing/tree/v8.2.2"
+                "source": "https://github.com/symfony/routing/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -1446,8 +1443,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-16T07:35:04+00:00",
-            "published-time": "2026-12-16T08:39:32+00:00"
+            "time": "2026-12-29T16:15:09+00:00",
+            "published-time": "2026-12-30T11:11:11+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -1539,16 +1536,16 @@
         },
         {
             "name": "symfony/string",
-            "version": "v8.2.2",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "ec5772c79eb8ed2d3467b88ba407f25bec5e1c43"
+                "reference": "693fc199ccb4549df25d488665e397a68913b5ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/ec5772c79eb8ed2d3467b88ba407f25bec5e1c43",
-                "reference": "ec5772c79eb8ed2d3467b88ba407f25bec5e1c43",
+                "url": "https://api.github.com/repos/symfony/string/zipball/693fc199ccb4549df25d488665e397a68913b5ce",
+                "reference": "693fc199ccb4549df25d488665e397a68913b5ce",
                 "shasum": ""
             },
             "require": {
@@ -1605,7 +1602,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v8.2.2"
+                "source": "https://github.com/symfony/string/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -1625,23 +1622,23 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T16:58:10+00:00",
-            "published-time": "2026-12-16T08:39:13+00:00"
+            "time": "2026-12-30T10:03:12+00:00",
+            "published-time": "2026-12-30T11:10:46+00:00"
         }
     ],
     "packages-dev": [
         {
             "name": "symfony/var-dumper",
-            "version": "v8.2.1",
+            "version": "v8.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/var-dumper.git",
-                "reference": "83dab7c8b27fd78a4394c5ae91411003bf9a5252"
+                "reference": "ed72342217888314fc29dd200b119a49cc9be73e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/83dab7c8b27fd78a4394c5ae91411003bf9a5252",
-                "reference": "83dab7c8b27fd78a4394c5ae91411003bf9a5252",
+                "url": "https://api.github.com/repos/symfony/var-dumper/zipball/ed72342217888314fc29dd200b119a49cc9be73e",
+                "reference": "ed72342217888314fc29dd200b119a49cc9be73e",
                 "shasum": ""
             },
             "require": {
@@ -1696,7 +1693,7 @@
                 "dump"
             ],
             "support": {
-                "source": "https://github.com/symfony/var-dumper/tree/v8.2.1"
+                "source": "https://github.com/symfony/var-dumper/tree/v8.2.3"
             },
             "funding": [
                 {
@@ -1716,8 +1713,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-28T16:34:09+00:00",
-            "published-time": "2026-12-10T12:18:55+00:00"
+            "time": "2026-12-29T16:15:09+00:00",
+            "published-time": "2026-12-30T11:11:16+00:00"
         }
     ],
     "aliases": [],
