@@ -35,12 +35,16 @@ CONVENTIONS.md
 /.claude/agent-memory-local/
 /.claude/scheduled_tasks.lock
 /.claude/scheduled_tasks.lock.bak
+/.claude/settings.json
+/.claude/settings.json.bak
 /.claude/settings.local.json
 /.claude/settings.local.json.bak
 /.claude/skills/
 /.claude/worktrees/
 /.codex/config.toml
 /.codex/config.toml.bak
+/.codex/hooks.json
+/.codex/hooks.json.bak
 /AGENTS.md
 /AGENTS.md.bak
 /CLAUDE.md
