@@ -5,9 +5,11 @@
 /.agnostic-ai/local/
 /.agnostic-ai/packs/
 /.claude/agent-memory-local/
+/.claude/settings.json
 /.claude/settings.local.json
 /.claude/skills/
 /.codex/config.toml
+/.codex/hooks.json
 /AGENTS.md
 /CLAUDE.md
 /agnostic-ai.local.yaml
